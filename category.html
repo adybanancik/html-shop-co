@@ -1,15 +1,28 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <title>Casual | SHOP.CO</title>
-  </head>
-  <body>
-    {{> header/my-header }}
-    {{> category/category-menu }}
-    {{> category/category }}
-    {{> footer/my-footer }}
-    <script type="module" src="./src/js/main.js"></script>
-  </body>
+</head>
+<body>
+{{> header/my-header }}
+<div class="category-page">
+    <div class="container">
+        <div class="category-page__wrap">
+            <div class="category-page__sidebar">
+                {{> category/category-menu }}
+                {{> category/category-filters }}
+            </div>
+            <div class="category-page__main">
+                {{> category/category }}
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{{> footer/my-footer }}
+<script type="module" src="./src/js/main.js"></script>
+</body>
 </html>

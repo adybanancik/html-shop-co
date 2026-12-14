@@ -1,0 +1,84 @@
+.filters {
+
+
+  &__panel {
+    width: 297px;
+    padding: 20px 24px;
+    border: var(--border);
+    border-radius: 20px;
+  }
+
+  &__heading, &__row, &__prices {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__title, &__subtitle {
+    font-family: var(--font);
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: normal;
+    text-transform: none;
+  }
+
+  &__section {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: var(--border);
+  }
+
+  &__row + &__row, &__heading + &__row {
+    margin-top: 16px;
+  }
+
+  &__subtext {
+    color: var(--text);
+  }
+
+  &__range, &__colors, &__sizes {
+    margin-top: 20px;
+  }
+
+  &__prices {
+    padding-left: 34px;
+    padding-right: 21px;
+    margin-top: 4px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  &__colors {
+    display: grid;
+    gap: 16px;
+  }
+
+  &__sizes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  &__size {
+    padding: 10px 20px;
+    border-radius: 40px;
+    background-color: var(--gray);
+    color: var(--text);
+    font-size: 14px;
+  }
+
+  &__size--selected {
+    color: white;
+    background-color: black;
+  }
+
+  &__apply {
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+    border-radius: 48px;
+    background-color: black;
+    color: white;
+    font-weight: 500;
+  }
+}

@@ -1,0 +1,19 @@
+.category-page {
+
+
+  &__wrap {
+    display: flex;
+    gap: 24px;
+  }
+
+  &__sidebar {
+    flex: 0 0 300px;
+
+  }
+
+  &__main {
+    flex: 1;
+  }
+
+
+}

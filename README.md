@@ -34,7 +34,7 @@ Pe cardurile produselor, butonul Add to Cart apare la trecerea cu mouse-ul sau l
 
 Coșul pornește cu cele trei produse din Figma. Reducerea este de 20%, iar livrarea costă 15 $ pentru un coș cu produse. Modificările se păstrează în localStorage sub cheia shop-co-cart. Ștergerea cheii și reîncărcarea paginii restabilesc exemplul inițial.
 
-Culorile și mărimile sunt prestabilite. Căutarea, contul, recenziile, paginarea, abonarea, codul promoțional și checkout-ul sunt doar vizuale. Nu sunt incluse filtre sau stiluri mobile.
+Culorile și mărimile sunt prestabilite. Căutarea, contul, recenziile, paginarea, abonarea, codul promoțional și checkout-ul sunt doar vizuale. Pagina /filters.html prezintă vizual filtrele desktop. Se deschide din catalog prin Filters.
 
 ## Verificare
 

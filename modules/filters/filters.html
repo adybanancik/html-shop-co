@@ -1,75 +1,78 @@
-<div class="filters">
-    <div class="filters__header" aria-hidden="true">
-        <div class="my-header__promo">Sign up and get 20% off to your first order. <u>Sign Up Now</u></div>
-        <div class="filters__bar">
-            <span class="filters__menu"></span>
-            <span class="logo">SHOP.CO</span>
-            <img src="/images/icons/search.svg" alt="">
-            <img src="/images/icons/cart.svg" alt="">
-            <img src="/images/icons/profile.svg" alt="">
+<main class="container filters">
+    <div class="filters__panel">
+        <div class="filters__heading">
+            <h1 class="filters__title">Filters</h1>
+            <img src="/images/filters/settings.svg" alt="">
         </div>
-    </div>
-
-    <section class="filters__panel">
-        <h1 class="filters__title">Filters <img src="/images/icons/filter-close.svg" alt=""></h1>
-        <div class="filters__group">
-            <ul class="filters__list">
-                <li>T-shirts</li>
-                <li>Shorts</li>
-                <li>Shirts</li>
-                <li>Hoodie</li>
-                <li>Jeans</li>
-            </ul>
+        <div class="filters__section">
+            <div class="filters__row">
+                <div class="filters__subtext">T-shirts</div>
+                <img src="/images/filters/next.svg" alt="">
+            </div>
+            <div class="filters__row">
+                <div class="filters__subtext">Shorts</div>
+                <img src="/images/filters/next.svg" alt="">
+            </div>
+            <div class="filters__row">
+                <div class="filters__subtext">Shirts</div>
+                <img src="/images/filters/next.svg" alt="">
+            </div>
+            <div class="filters__row">
+                <div class="filters__subtext">Hoodie</div>
+                <img src="/images/filters/next.svg" alt="">
+            </div>
+            <div class="filters__row">
+                <div class="filters__subtext">Jeans</div>
+                <img src="/images/filters/next.svg" alt="">
+            </div>
         </div>
-
-        <div class="filters__group">
-            <h2 class="filters__title">Price</h2>
+        <div class="filters__section">
+            <div class="filters__heading"><h2 class="filters__subtitle">Price</h2><img src="/images/filters/up.svg" alt=""></div>
             <div class="filters__range">
-                <span>$50</span>
-                <span>$200</span>
+                <img src="/images/filters/range.svg" alt="">
+                <div class="filters__prices"><span>$50</span><span>$200</span></div>
             </div>
         </div>
-
-        <div class="filters__group">
-            <h2 class="filters__title">Colors</h2>
+        <div class="filters__section">
+            <div class="filters__heading"><h2 class="filters__subtitle">Colors</h2><img src="/images/filters/up.svg" alt=""></div>
             <div class="filters__colors">
-                <img src="/images/icons/filter-green.svg" alt="Green">
-                <img src="/images/icons/filter-red.svg" alt="Red">
-                <img src="/images/icons/filter-yellow.svg" alt="Yellow">
-                <img src="/images/icons/filter-orange.svg" alt="Orange">
-                <img src="/images/icons/filter-cyan.svg" alt="Cyan">
-                <img src="/images/icons/filter-blue.svg" alt="Blue, selected">
-                <img src="/images/icons/filter-purple.svg" alt="Purple">
-                <img src="/images/icons/filter-pink.svg" alt="Pink">
-                <img src="/images/icons/filter-white.svg" alt="White">
-                <img src="/images/icons/filter-black.svg" alt="Black">
+                <img src="/images/filters/colors-first.svg" alt="Green, red, yellow, orange, cyan">
+                <img src="/images/filters/colors-second.svg" alt="Blue selected, purple, pink, white, black">
             </div>
         </div>
-
-        <div class="filters__group">
-            <h2 class="filters__title">Size</h2>
-            <ul class="filters__sizes">
-                <li>XX-Small</li>
-                <li>X-Small</li>
-                <li>Small</li>
-                <li>Medium</li>
-                <li class="filters__selected">Large</li>
-                <li>X-Large</li>
-                <li>XX-Large</li>
-                <li>3X-Large</li>
-                <li>4X-Large</li>
-            </ul>
+        <div class="filters__section">
+            <div class="filters__heading"><h2 class="filters__subtitle">Size</h2><img src="/images/filters/up.svg" alt=""></div>
+            <div class="filters__sizes">
+                <div class="filters__size">XX-Small</div>
+                <div class="filters__size">X-Small</div>
+                <div class="filters__size">Small</div>
+                <div class="filters__size">Medium</div>
+                <div class="filters__size filters__size--selected">Large</div>
+                <div class="filters__size">X-Large</div>
+                <div class="filters__size">XX-Large</div>
+                <div class="filters__size">3X-Large</div>
+                <div class="filters__size">4X-Large</div>
+            </div>
         </div>
-
-        <div class="filters__group">
-            <h2 class="filters__title">Dress Style</h2>
-            <ul class="filters__list">
-                <li>Casual</li>
-                <li>Formal</li>
-                <li>Party</li>
-                <li>Gym</li>
-            </ul>
+        <div class="filters__section">
+            <div class="filters__heading"><h2 class="filters__subtitle">Dress Style</h2><img src="/images/filters/up.svg" alt=""></div>
+            <div class="filters__row">
+                <div class="filters__subtext">Casual</div>
+                <img src="/images/filters/next.svg" alt="">
+            </div>
+            <div class="filters__row">
+                <div class="filters__subtext">Formal</div>
+                <img src="/images/filters/next.svg" alt="">
+            </div>
+            <div class="filters__row">
+                <div class="filters__subtext">Party</div>
+                <img src="/images/filters/next.svg" alt="">
+            </div>
+            <div class="filters__row">
+                <div class="filters__subtext">Gym</div>
+                <img src="/images/filters/next.svg" alt="">
+            </div>
         </div>
-        <button class="btn btn--black filters__apply" type="button" disabled>Apply Filter</button>
-    </section>
-</div>
+        <button class="filters__apply" type="button" disabled>Apply Filter</button>
+    </div>
+</main>

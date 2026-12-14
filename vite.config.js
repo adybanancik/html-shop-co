@@ -10,6 +10,7 @@ export default defineConfig({
         home: resolve(__dirname, "index.html"),
         category: resolve(__dirname, "category.html"),
         product: resolve(__dirname, "product.html"),
+        filters: resolve(__dirname, "filters.html"),
         cart: resolve(__dirname, "cart.html"),
       },
     },
