@@ -1,0 +1,91 @@
+.reviews {
+  margin-top: 80px;
+
+  &__subtext {
+    color: var(--text);
+  }
+
+  &__tabs {
+    display: flex;
+    text-align: center;
+    font-size: 20px;
+    color: var(--text);
+    margin-bottom: 24px;
+
+    span {
+      width: 33.333%;
+      padding-bottom: 24px;
+      border-bottom: var(--border);
+    }
+
+    span:nth-child(2) {
+      border-bottom: 2px solid black;
+      color: black;
+      font-weight: 500;
+    }
+  }
+
+  &__header,
+  &__header > div,
+  .reviews__rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__header {
+    margin-bottom: 24px;
+
+    .reviews__subtitle {
+      font-size: 24px;
+    }
+
+    .pill {
+      flex: none;
+      color: black;
+    }
+
+    .pill:first-child {
+      padding: 12px;
+    }
+
+    .btn {
+      min-width: 166px;
+      height: 48px;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  &__card {
+    border: var(--border);
+    border-radius: 20px;
+    padding: 28px 32px;
+
+    .reviews__subtitle {
+      display: flex;
+      gap: 4px;
+      font-size: 20px;
+      margin: 15px 0 10px;
+    }
+
+    .reviews__subtext {
+      line-height: 22px;
+    }
+
+    .reviews__subtext + .reviews__subtext {
+      margin-top: 24px;
+      font-weight: 500;
+    }
+  }
+
+  > .btn {
+    display: flex;
+    margin: 36px auto 0;
+  }
+}

@@ -1,0 +1,97 @@
+.my-footer {
+  margin-top: 80px;
+  background: linear-gradient(white 90px, var(--gray) 90px);
+  padding-bottom: 65px;
+
+  &__subtext {
+    color: var(--text);
+  }
+
+  &__newsletter,
+  &__links,
+  &__bottom {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__newsletter {
+    background: black;
+    color: white;
+    border-radius: 20px;
+    align-items: center;
+    padding: 36px 64px;
+
+    .my-footer__title {
+      font-size: 40px;
+      line-height: 45px;
+    }
+
+    .pill,
+    .btn {
+      color: black;
+      width: 349px;
+      background: white;
+    }
+
+    .btn {
+      color: black;
+      margin-top: 14px;
+      height: 46px;
+    }
+  }
+
+  &__links {
+    padding: 50px 0;
+    border-bottom: var(--border);
+
+    .my-footer__subtitle {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .my-footer__subtext {
+      margin-top: 18px;
+    }
+
+    > div:first-child {
+      width: 248px;
+
+      .my-footer__subtext {
+        font-size: 14px;
+        line-height: 22px;
+      }
+    }
+  }
+
+  &__social {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+
+    img {
+      grid-column: 1;
+      grid-row: 1;
+    }
+  }
+
+  &__bottom {
+    align-items: center;
+    color: var(--text);
+    font-size: 14px;
+    padding-top: 12px;
+
+    div {
+      display: flex;
+      gap: 2px;
+    }
+  }
+}

@@ -1,0 +1,47 @@
+.customers {
+  margin-top: 80px;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+  }
+
+  &__arrows {
+    display: flex;
+    gap: 12px;
+
+    img:first-child {
+      transform: rotate(90deg);
+    }
+
+    img:last-child {
+      transform: rotate(-90deg);
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  &__card {
+    border: var(--border);
+    border-radius: 20px;
+    padding: 28px 32px;
+  }
+
+  &__subtitle {
+    display: flex;
+    gap: 4px;
+    font-size: 20px;
+    margin: 15px 0 10px;
+  }
+
+  &__subtext {
+    color: var(--text);
+    line-height: 22px;
+  }
+}

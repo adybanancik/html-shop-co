@@ -1,0 +1,24 @@
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 62px;
+  width: fit-content;
+  padding: 0 24px;
+  justify-content: center;
+  min-width: 212px;
+  height: 52px;
+  background: white;
+  border: var(--border);
+  font-weight: 500;
+
+  &--black {
+    background: black;
+    color: white;
+  }
+
+  &:enabled:hover,
+  &[href]:hover {
+    opacity: 0.8;
+  }
+}

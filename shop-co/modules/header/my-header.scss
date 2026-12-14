@@ -1,0 +1,32 @@
+.my-header {
+  &__promo {
+    position: relative;
+    text-align: center;
+    background: black;
+    color: white;
+    font-size: 14px;
+    line-height: 38px;
+
+    img {
+      position: absolute;
+      right: calc(50% - 620px);
+      top: 9px;
+    }
+  }
+
+  &__inner,
+  &__icons,
+  a {
+    display: flex;
+    align-items: center;
+  }
+
+  &__inner {
+    height: 96px;
+    gap: 40px;
+  }
+
+  &__icons {
+    gap: 14px;
+  }
+}

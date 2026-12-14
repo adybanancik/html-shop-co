@@ -1,0 +1,68 @@
+<section class="cart container">
+    <h1 class="cart__title">Your cart</h1>
+    <div class="cart__layout">
+        <div class="cart__items">
+            <a class="cart__empty" href="./category.html" hidden>Your cart is empty. Continue shopping →</a>
+            <div class="cart__list"></div>
+        </div>
+        <div id="cart-item" hidden>
+            <img class="cart__photo" alt="">
+            <div>
+                <h3 class="cart__name"></h3>
+                <div class="cart__subtext">
+                    Size:
+                    <span class="cart__size"></span>
+                </div>
+                <div class="cart__subtext">
+                    Color:
+                    <span class="cart__color"></span>
+                </div>
+                <b class="cart__price"></b>
+            </div>
+            <div class="cart__actions">
+                <button data-remove aria-label="Remove item">
+                    <img src="/images/icons/delete.svg" alt="">
+                </button>
+                <div class="quantity">
+                    <button type="button" data-minus aria-label="Decrease quantity">
+                        <img src="/images/icons/decrease.svg" alt="">
+                    </button>
+                    <output>1</output>
+                    <button type="button" data-plus aria-label="Increase quantity">
+                        <img src="/images/icons/increase.svg" alt="">
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="cart__summary">
+            <h2 class="cart__summary-title">Order Summary</h2>
+            <div class="cart__subtext">
+                Subtotal
+                <b data-subtotal></b>
+            </div>
+            <div class="cart__subtext">
+                Discount (-20%)
+                <b data-discount></b>
+            </div>
+            <div class="cart__subtext">
+                Delivery Fee
+                <b data-delivery></b>
+            </div>
+            <div class="cart__subtext cart__total">
+                Total
+                <b data-total></b>
+            </div>
+            <div class="cart__promo">
+                <div class="pill">
+                    <img src="/images/icons/tag.svg" alt="">
+                    Add promo code
+                </div>
+                <button class="btn btn--black" disabled>Apply</button>
+            </div>
+            <button disabled class="btn btn--black">
+                Go to Checkout
+                <img src="/images/icons/checkout.svg" alt="">
+            </button>
+        </div>
+    </div>
+</section>
